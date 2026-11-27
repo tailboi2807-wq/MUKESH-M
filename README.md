@@ -28,6 +28,6 @@
 ### 📫 Connect With Me
 - **GitHub:** [Your GitHub Profile](https://github.com/)
 - **Email:** tailboi2807@gmail.com
-
+- **Linkdin:** www.linkedin.com/in/m-mukesh-1226b8452
 ---
 ⭐ *"Learning every day, building step by step!"*
