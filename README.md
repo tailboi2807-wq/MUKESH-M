@@ -27,7 +27,7 @@
 
 ### 📫 Connect With Me
 - **GitHub:** [Your GitHub Profile](https://github.com/)
-- **Email:** Your email address
+- **Email:** tailboi2807@gmail.com
 
 ---
 ⭐ *"Learning every day, building step by step!"*
